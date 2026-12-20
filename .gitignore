@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+build
+.DS_Store
+*.log
+.env*.local
+.vercel
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Keep raw source project folders local (clean verified screenshots live in public/projects/)
+Project 1 - Executive Support/
+Project 2 - Client Management/

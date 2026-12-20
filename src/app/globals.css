@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Strict Two-Colour Palette: Powder Blue & Vintage Wine */
+  --color-powder-blue: #9DB3D3;
+  --color-vintage-wine: #3F1521;
+
+  /* Mapped semantic tokens — strictly derived from #9DB3D3 and #3F1521 */
+  --color-blush-petal: #9DB3D3;
+  --color-blush-soft: #9DB3D3;
+  --color-blush-deep: #8FA7CA;
+  --color-rosewood: #3F1521;
+  --color-rosewood-deep: #3F1521;
+  --color-rosewood-hover: #2E0F18;
+  --color-sage-leaf: #9DB3D3;
+  --color-sage-soft: #9DB3D3;
+  --color-sage-deep: #3F1521;
+  --color-misty-sky: #9DB3D3;
+  --color-misty-soft: #9DB3D3;
+  --color-midnight-lagoon: #3F1521;
+  --color-lagoon-deep: #3F1521;
+  --color-lagoon-footer: #3F1521;
+  --color-lagoon-muted: #3F1521;
+  --color-blush-ink: #9DB3D3;
+
+  /* Legacy alias tokens pointing cleanly to the two colours */
+  --color-cosmic-latte: #9DB3D3;      /* Continuous Powder Blue canvas */
+  --color-latte-pure: #9DB3D3;        /* Unified Powder Blue surface */
+  --color-latte-soft: #9DB3D3;
+  --color-latte-deep: #9DB3D3;
+
+  --color-whispy-blue: #9DB3D3;       /* Powder Blue text/rules on Vintage Wine */
+  --color-blue-mist: #9DB3D3;
+  --color-blue-soft: #9DB3D3;
+  --color-blue-line: #3F1521;
+
+  --color-sangria: #3F1521;           /* Vintage Wine primary buttons & accents */
+  --color-sangria-deep: #2E0F18;      /* Subtle darker hover state of Vintage Wine */
+  --color-sangria-tint: #9DB3D3;
+
+  --color-coffee-bean: #3F1521;       /* Vintage Wine typography & dark sections */
+  --color-coffee-soft: #3F1521;
+  --color-coffee-muted: #3F1521;
+  --color-coffee-footer: #3F1521;     /* Seamless Vintage Wine Footer */
+  --color-deep-black: #3F1521;        /* Vintage Wine display headings */
+
+  /* Typography */
+  --font-serif: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-powder-blue);
+    color: var(--color-vintage-wine);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-powder-blue);
+    color: var(--color-vintage-wine);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--color-vintage-wine);
+    color: var(--color-powder-blue);
+  }
+}
+
+/* Crisp duotone hairlines */
+.editorial-rule {
+  height: 1px;
+  background-color: rgba(63, 21, 33, 0.22);
+}
+
+.editorial-rule-light {
+  height: 1px;
+  background-color: rgba(157, 179, 211, 0.28);
+}
+
+/* Accessible focus outlines matching brand identity */
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-vintage-wine);
+  outline-offset: 3px;
+}

@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, FileText, Globe, MapPin } from "lucide-react";
 import { isPlaceholder, portfolioConfig } from "@/data/portfolio";
@@ -12,7 +11,6 @@ import { ContactSection } from "@/components/ContactSection";
 
 export default function HomePage() {
   const { profile, hero } = portfolioConfig;
-  const hasProfileImage = !isPlaceholder(profile.profileImagePath);
   const hasResume = !isPlaceholder(profile.resumePath);
 
   return (
@@ -98,60 +96,47 @@ export default function HomePage() {
                   aria-hidden="true"
                 />
 
-                {hasProfileImage ? (
-                  <div className="relative border border-[var(--color-vintage-wine)] bg-[var(--color-vintage-wine)] p-2">
-                    <Image
-                      src={profile.profileImagePath}
-                      alt={profile.profileImageAlt}
-                      width={520}
-                      height={620}
-                      priority
-                      className="w-full h-auto object-cover"
-                    />
+                <div className="relative bg-[var(--color-vintage-wine)] text-[var(--color-powder-blue)] p-8 sm:p-10 border border-[var(--color-vintage-wine)]">
+                  <div className="flex items-start justify-between border-b border-[var(--color-powder-blue)]/25 pb-6">
+                    <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--color-powder-blue)]">
+                      Portfolio Dossier
+                    </span>
+                    <span className="font-serif italic text-sm text-[var(--color-powder-blue)]">
+                      Ed. 2026
+                    </span>
                   </div>
-                ) : (
-                  <div className="relative bg-[var(--color-vintage-wine)] text-[var(--color-powder-blue)] p-8 sm:p-10 border border-[var(--color-vintage-wine)]">
-                    <div className="flex items-start justify-between border-b border-[var(--color-powder-blue)]/25 pb-6">
-                      <span className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--color-powder-blue)]">
-                        Portfolio Dossier
-                      </span>
-                      <span className="font-serif italic text-sm text-[var(--color-powder-blue)]">
-                        Ed. 2026
+
+                  <div className="py-10 flex flex-col items-center text-center">
+                    <div className="flex h-24 w-24 items-center justify-center border border-[var(--color-powder-blue)]/45">
+                      <span className="font-serif text-4xl italic font-medium tracking-[-0.02em] text-[var(--color-powder-blue)]">
+                        {profile.initials}
                       </span>
                     </div>
+                    <p className="mt-6 font-serif text-2xl font-medium tracking-[-0.01em] text-[var(--color-powder-blue)]">
+                      {profile.name}
+                    </p>
+                    <p className="mt-1.5 text-xs uppercase tracking-[0.16em] text-[var(--color-powder-blue)]/85">
+                      Executive &amp; Operations Support
+                    </p>
+                  </div>
 
-                    <div className="py-10 flex flex-col items-center text-center">
-                      <div className="flex h-24 w-24 items-center justify-center border border-[var(--color-powder-blue)]/45">
-                        <span className="font-serif text-4xl italic font-medium tracking-[-0.02em] text-[var(--color-powder-blue)]">
-                          {profile.initials}
-                        </span>
-                      </div>
-                      <p className="mt-6 font-serif text-2xl font-medium tracking-[-0.01em] text-[var(--color-powder-blue)]">
-                        {profile.name}
-                      </p>
-                      <p className="mt-1.5 text-xs uppercase tracking-[0.16em] text-[var(--color-powder-blue)]/85">
-                        Executive &amp; Operations Support
-                      </p>
+                  <div className="border-t border-[var(--color-powder-blue)]/25 pt-5 space-y-2.5 text-xs text-[var(--color-powder-blue)]">
+                    <div className="flex justify-between gap-4">
+                      <span className="uppercase tracking-[0.14em] opacity-80">Focus</span>
+                      <span className="text-right font-medium">EA · Ops · Client Mgmt · AI</span>
                     </div>
-
-                    <div className="border-t border-[var(--color-powder-blue)]/25 pt-5 space-y-2.5 text-xs text-[var(--color-powder-blue)]">
-                      <div className="flex justify-between gap-4">
-                        <span className="uppercase tracking-[0.14em] opacity-80">Focus</span>
-                        <span className="text-right font-medium">EA · Ops · Client Mgmt · AI</span>
-                      </div>
-                      <div className="flex justify-between gap-4">
-                        <span className="uppercase tracking-[0.14em] opacity-80">Education</span>
-                        <span className="text-right font-medium">
-                          B.Tech CSE, {profile.education.graduationYear}
-                        </span>
-                      </div>
-                      <div className="flex justify-between gap-4">
-                        <span className="uppercase tracking-[0.14em] opacity-80">Base</span>
-                        <span className="text-right font-medium">{profile.location}</span>
-                      </div>
+                    <div className="flex justify-between gap-4">
+                      <span className="uppercase tracking-[0.14em] opacity-80">Education</span>
+                      <span className="text-right font-medium">
+                        B.Tech CSE, {profile.education.graduationYear}
+                      </span>
+                    </div>
+                    <div className="flex justify-between gap-4">
+                      <span className="uppercase tracking-[0.14em] opacity-80">Base</span>
+                      <span className="text-right font-medium">{profile.location}</span>
                     </div>
                   </div>
-                )}
+                </div>
               </div>
             </Reveal>
           </div>

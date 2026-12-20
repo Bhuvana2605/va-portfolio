@@ -49,13 +49,12 @@ Any value formatted as `[UPPERCASE_PLACEHOLDER]` is automatically detected by `i
 
 Update these values in `src/data/portfolio.ts`:
 
-1. `profile.email` — Currently `[EMAIL_PLACEHOLDER]`. Replacing with your professional email activates direct `mailto:` buttons in the Contact section and Footer.
-2. `profile.resumePath` — Currently `[RESUME_FILE_PLACEHOLDER]`. Place your PDF in `public/resume/Bhuvana-Sri-Chikoti-Resume.pdf` and set `resumePath: "/resume/Bhuvana-Sri-Chikoti-Resume.pdf"`.
-3. `profile.profileImagePath` — Currently `[PROFILE_IMAGE_PLACEHOLDER]`. Place your headshot in `public/profile.jpg` and set `profileImagePath: "/profile.jpg"` (otherwise the tasteful `BC` editorial dossier card renders).
-4. `featuredProjects[2].liveUrl` & `caseStudies.catalystOps.liveUrl` — Configured to `https://catalystops-ai.vercel.app/` (update anytime in `src/data/portfolio.ts`).
-5. `caseStudies.catalystOps.optionalScreenshots` — Optional screenshot slots (`Dashboard`, `Task Tracker`, `Template Library`, `Outreach Tracker`, `Calendar`). Add images to `public/projects/catalystops/` and fill in `src`, `width`, and `height` to display them automatically.
-6. `experience[0..2].period` — Currently `[DATE_PLACEHOLDER_DEVCATALYST]`, `[DATE_PLACEHOLDER_VISWAM]`, and `[DATE_PLACEHOLDER_SOCIAL_MEDIA]`.
-7. `siteUrl` — Update with your production Vercel URL after deployment so `sitemap.xml`, `robots.txt`, and Open Graph links point to your real domain.
+1. `profile.email` — Configured to `chikotibhuvanasri26@gmail.com`.
+2. `profile.resumePath` — Configured to `/resume/Bhuvana_Sri_Virtual_Assistant.pdf` (served from `public/resume/`).
+3. `featuredProjects[2].liveUrl` & `caseStudies.catalystOps.liveUrl` — Configured to `https://catalystops-ai.vercel.app/`.
+4. `caseStudies.catalystOps.optionalScreenshots` — Optional screenshot slots (`Dashboard`, `Task Tracker`, `Template Library`, `Outreach Tracker`, `Calendar`). Add images to `public/projects/catalystops/` and fill in `src`, `width`, and `height` to display them automatically.
+5. `experience[0..2].period` — Currently `[DATE_PLACEHOLDER_DEVCATALYST]`, `[DATE_PLACEHOLDER_VISWAM]`, and `[DATE_PLACEHOLDER_SOCIAL_MEDIA]`.
+6. `siteUrl` — Update with your production Vercel URL after deployment so `sitemap.xml`, `robots.txt`, and Open Graph links point to your real domain.
 
 ## Project Asset Hygiene
 

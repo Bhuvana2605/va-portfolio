@@ -82,10 +82,8 @@ export const portfolioConfig = {
       graduationYear: "2026",
     },
     linkedinUrl: "https://www.linkedin.com/in/bhuvana-srii",
-    email: "[EMAIL_PLACEHOLDER]",
-    resumePath: "[RESUME_FILE_PLACEHOLDER]",
-    profileImagePath: "[PROFILE_IMAGE_PLACEHOLDER]",
-    profileImageAlt: "Portrait of Bhuvana Sri Chikoti",
+    email: "chikotibhuvanasri26@gmail.com",
+    resumePath: "/resume/Bhuvana_Sri_Virtual_Assistant.pdf",
   },
 
   hero: {

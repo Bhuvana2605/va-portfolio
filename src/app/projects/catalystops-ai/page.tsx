@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, Clock, Info } from "lucide-react";
+import { ArrowUpRight, Clock, Info } from "lucide-react";
+import { BackButton } from "@/components/BackButton";
 import { isPlaceholder, portfolioConfig } from "@/data/portfolio";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CaseStudyNav } from "@/components/CaseStudyNav";
@@ -27,13 +27,7 @@ export default function CatalystOpsCaseStudy() {
       {/* Project Header */}
       <section className="bg-[var(--color-coffee-bean)] text-[var(--color-cosmic-latte)]">
         <div className="mx-auto max-w-7xl px-5 pt-10 pb-16 sm:px-8 sm:pt-14 sm:pb-24 lg:px-10">
-          <Link
-            href="/projects"
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-whispy-blue)] hover:text-[var(--color-cosmic-latte)] transition-colors"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-            Back to Featured Projects
-          </Link>
+          <BackButton label="Back" fallbackHref="/projects" tone="dark" />
 
           <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">

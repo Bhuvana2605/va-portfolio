@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BackButton } from "@/components/BackButton";
 import { ContactSection } from "@/components/ContactSection";
 
 export const metadata: Metadata = {
@@ -9,7 +10,10 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="bg-[var(--color-coffee-bean)]">
+    <div className="bg-[var(--color-vintage-wine)]">
+      <div className="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-12 lg:px-10">
+        <BackButton label="Back" fallbackHref="/" tone="dark" />
+      </div>
       <ContactSection />
     </div>
   );

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { ArrowLeft, Info } from "lucide-react";
+import { Info } from "lucide-react";
+import { BackButton } from "@/components/BackButton";
 import { portfolioConfig } from "@/data/portfolio";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ScreenshotGallery } from "@/components/ScreenshotGallery";
@@ -22,13 +22,7 @@ export default function ExecutiveSupportCaseStudy() {
       {/* Project Header */}
       <section className="bg-[var(--color-cosmic-latte)] border-b border-[var(--color-coffee-bean)]/12">
         <div className="mx-auto max-w-7xl px-5 pt-10 pb-16 sm:px-8 sm:pt-14 sm:pb-20 lg:px-10">
-          <Link
-            href="/projects"
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--color-sangria)] hover:text-[var(--color-deep-black)] transition-colors"
-          >
-            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-            Back to Featured Projects
-          </Link>
+          <BackButton label="Back" fallbackHref="/projects" />
 
           <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">

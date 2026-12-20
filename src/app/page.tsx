@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, FileText, Globe, MapPin } from "lucide-react";
-import { isPlaceholder, portfolioConfig } from "@/data/portfolio";
+import { ArrowRight, Globe, MapPin } from "lucide-react";
+import { portfolioConfig } from "@/data/portfolio";
 import { Reveal } from "@/components/EditorialMotion";
 import { AboutSection } from "@/components/sections/AboutSection";
 import { ServicesSection } from "@/components/sections/ServicesSection";
@@ -11,7 +11,6 @@ import { ContactSection } from "@/components/ContactSection";
 
 export default function HomePage() {
   const { profile, hero } = portfolioConfig;
-  const hasResume = !isPlaceholder(profile.resumePath);
 
   return (
     <div className="bg-[var(--color-cosmic-latte)]">
@@ -54,26 +53,6 @@ export default function HomePage() {
                 >
                   {hero.secondaryCta}
                 </Link>
-
-                {hasResume ? (
-                  <a
-                    href={profile.resumePath}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-[var(--color-coffee-bean)] underline decoration-[var(--color-sangria)]/50 underline-offset-4 hover:text-[var(--color-sangria)] transition-colors"
-                  >
-                    <FileText className="h-4 w-4" aria-hidden="true" />
-                    {hero.resumeCta}
-                  </a>
-                ) : (
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-1.5 px-3 py-2 text-sm font-medium text-[var(--color-coffee-bean)] underline decoration-[var(--color-sangria)]/50 underline-offset-4 hover:text-[var(--color-sangria)] transition-colors"
-                  >
-                    <FileText className="h-4 w-4" aria-hidden="true" />
-                    {hero.resumeCta}
-                  </Link>
-                )}
               </div>
 
               <div className="mt-10 pt-6 border-t border-[var(--color-coffee-bean)]/12 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium tracking-wide text-[var(--color-coffee-muted)]">

@@ -73,7 +73,8 @@ export function ContactSection() {
                   className="inline-flex items-center gap-2 border border-[var(--color-cosmic-latte)]/30 px-5 py-3.5 text-sm font-medium text-[var(--color-cosmic-latte)] hover:border-[var(--color-whispy-blue)] hover:text-[var(--color-whispy-blue)] transition-colors"
                 >
                   <FileText className="h-4 w-4" aria-hidden="true" />
-                  Download Resume
+                  View Resume
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               ) : null}
             </div>
